@@ -1,0 +1,25 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "webTestcases": "npx playwright test --grep @web",
+    "customConfig": "npx playwright test --config=playwright_custom.config.js",
+    "chromeProjects": "npx playwright test --project=chromium",
+    "allure-report": "npx playwright test --reporter=line,allure-playwright"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.3"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
